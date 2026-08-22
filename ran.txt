@@ -1,0 +1,190 @@
+# MISC
+    At this envoronment our human emotions are at peak and we take decion according to that 
+        but that because emption are at peak 
+
+
+# Major Setback
+
+1. The Setup (Situation)
+Event: Microsoft SDE intern interview during placement season.
+
+Mindset: Very confident due to daily DSA and competitive programming.
+
+Assumption: Thought just writing the correct code silently was enough.
+
+Personal Trait: I was naturally a very shy person. I would hesitate to even ask doubts to my teachers.
+
+2. The Failure & Realization (Action)
+Outcome: Got rejected, which was a huge reality check.
+The Mistake: Realized an interview requires you to explain your approach and take hints.
+The Gap: I was fully prepared for the coding part, but my shyness and lack of communication completely failed me.
+3. The Fix (Result)
+Fix 1: Pair Programming. Started doing mock interviews with a friend. We put pressure on each other by constantly asking, "Why are you writing it this way?"
+Fix 2: YouTube Channel. Started explaining tech concepts on camera to directly attack my hesitation and force myself to speak out loud.
+4. The Takeaway (The Biggest Change)
+Breaking the Silence: This was my biggest failure because it led to my biggest personal change. It completely removed my shyness.
+The Result Today: Now, whether it is talking to teachers, discussing with peers, or sitting in an interview, I don't hesitate. Wherever it is required, I just break the silence and communicate freely.
+Final Lesson: It changed me from a silent competitive programmer into a confident, communicative software engineer.
+
+
+# What is your biggest weakness? or   Tell me about a time you stepped out of your comfort zone?
+Situation:
+    My biggest weakness used to be my shyness and my inability to communicate my technical thoughts clearly.
+    I was good at my technical skills and studies, but I would hesitate to even ask doubts to my teachers.
+    This weakness was fully exposed when I faced a rejection from Microsoft. 
+    I realized I was rejected not because I lacked the skills, but because I could not communicate my technical logic to the interviewer clearly.
+
+Task:
+    I realized that technical knowledge alone isn't enough. 
+    I needed to completely overhaul my communication skills and overcome my fear of speaking in front of people, or it would block my career growth.
+Action:
+    I started making YouTube videos to practice explaining concepts out loud, and I started doing pair programming so I was forced to explain my code to another person in real-time.
+    For public speaking: I put myself in uncomfortable situations. During my first college presentation on the NEP, I was literally shivering and sweating.
+    Instead of avoiding it after that, I started specifically choosing open electives that involved presentations to keep pushing myself outside my comfort zone.
+
+Result:
+    Gradually, my confidence improved. Just before summer vacation, I gave a presentation where I was completely comfortable.
+    It was my best presentation ever, and I was the only student in the class who received appreciation from the teacher.
+    Now I am the who break the silence and speak whereever it need
+# Tell me about a time you stepped out of your comfort zone (technical version)
+Learning React and next -> React
+
+
+# Tell me about a time you made a wrong decision.
+Choosing NEXT js for my YOlab project as I awas familiar with react I think choosing NEXT will be bestg as project will go in Futureforce
+but then it was completely new adn the abstract of NEXT i was completly then everytime I just copy error adn paste to gemini to find 
+errro then i realise I cannot handle this so i step back adn continue with raect and now upgradin gmy yolab as it need
+Then i relise why doing perfect at initial stage just make baseline then acc ro req use resource
+now when i was doing fornten mamange with react then I know how thigns acually works that step was wrong and i am confiden 
+that i step back other wise I wasn't able to tell abotu yolab much then 
+# Tell me about a time 
+    you realized you needed to learn something new to move forward?
+    wanted to understand how things work behind the scenes, not just on the surface?
+    Tell me about a time you felt completely stuck or frustrated, and how you handled it?
+When I started backend, I used Python and Django. I was learning it thorugh tutorial and docs but Django does a lot of things automatically.
+This is great for making things fast, but as a beginner, it hid the core concepts from me.
+LIke I was just memoizinfg what and how but not able to interpret why like why  I am craeting View models templates structure
+routes etc. I was feeling stuck because I wanted to understand the internal working, not just write setup code I loose intersent from that.
+I wanted to learn the core base. So, I took a web course in college and shifted to Node.js.
+In Node.js, I started a server from just one single file.
+It had no extra overhead. As my project grew,  I come to know why we need those segrgation adn multiple file setup
+Django does all this automatically which is good but as a beginner ti was complety abstract to me
+Bt after learnig node everythign was crystal clear to me why Django automatic doing that part 
+This manual work made my concepts 100% clear. It removed the 'magic' of backend.
+---
+
+One of the biggest mistakes I made earlier was not taking communication as seriously as I should have.
+I used to believe that if I was doing my technical work well, that was enough. But during one of my group projects, 
+I realized that even when the technical work is good, poor communication can create misunderstandings, delays, and unnecessary conflicts within the team.
+That experience made me realize that communication is not just about speaking well;
+ it is about clearly sharing your ideas, listening to others, and making sure everyone is aligned.
+Since then, I've consciously worked on this. In team projects, I try to communicate my ideas early, 
+ask for feedback, and clarify responsibilities instead of making assumptions.
+I have seen a noticeable improvement in how I collaborate with teammates.
+So, my biggest mistake was underestimating the importance of communication, and 
+the biggest lesson I learned from it was that strong technical 
+skills are much more effective when combined with clear communication.
+
+
+# 
+My friend was shortlisted for the Salesforce Futureforce AI Hackathon. Before the final project submission, his team had to submit a working prototype. 
+He had taken responsibility for the backend, but he was new to the technology stack and did not have much backend experience.
+Since the deadline was very close, he asked me for help.
+I checked the backend, found the issue, and fixed the endpoints so they were working correctly. 
+I also explained to him logically why the issue was happening, so he could understand and handle similar problems himself.
+His team successfully submitted the prototype and was selected as a semifinalist.
+
+
+# Tell me about a time 
+    you had a disagreement/conflict with a teammate.
+    you had to compromise.
+    you changed your approach.
+    you put the team's interest above your own.
+    you had to make a difficult team decision.
+
+Situation : 
+I was working in a team of 3 members on a college project.
+Before starting the implementation, we had to finalize and submit our project proposal.
+
+Conflict
+
+I proposed building a Crypto network.
+One of my teammates wanted to build an LLM prototype from scratch.
+Both of us were strongly convinced about our own ideas and kept trying to push them.
+Because we were focusing on convincing each other, we weren't making any progress toward selecting an idea.
+
+Action
+
+I realized that continuing the argument wasn't productive.
+I suggested that instead of deciding based on our personal preferences, we should objectively evaluate both ideas.
+I proposed creating a simple checklist with criteria such as:
+Time available
+Technical feasibility
+Resources required
+Complexity
+Learning value
+Whether we could realistically complete it within the deadline
+We evaluated both ideas using the same criteria, so the decision would be fair.
+
+Result
+
+After evaluating them, we realized that neither idea was a good fit for our available time and resources.
+I was also willing to drop my own idea instead of trying to defend it.
+We discussed alternatives and jointly decided to build an LLM-based data-analysis agent.
+This resolved the disagreement, and we were able to start working together smoothly.
+
+Learning
+
+I learned that during a disagreement, the goal shouldn't be to prove that my idea is right.
+The goal should be to find the best solution for the team.
+Since then, when I face disagreements, I try to understand the other person's reasoning and, whenever possible, use objective criteria instead of personal opinions to make the decision.
+
+# Leadership / taking ownership
+
+Situation:
+    My class needed a new Class Representative (CR).
+    No one was coming forward, so I took the responsibility and stepped up.
+Task:
+    I had to manage the whole class and act as a bridge between teachers and students.
+    I had to make sure all important notifications from the teacher side reached every student without any delay.
+Action:
+    I took charge of all communication and daily issues.
+    Many times, if anything went wrong, students would blame me.
+    There was high pressure because my classmates were always waiting for my decisions and updates.
+
+Result (What I learned):
+    I learned to stay calm under pressure and never make decisions in emotion.
+    (give this exacly line in learing heading) Biggest Lesson : I realized that you cannot satisfy 100% of the people.
+        So never make a decision just to please an individual. Instead, go with what is required and what is right.
+    The biggest thing I learned from being a CR is that once people depend on you, you can no longer behave only as an individual. 
+    You have to be responsible, sensible, and accountable for your actions, especially when there is pressure
+
+
+
+I achieved a 10/10 SGPA in the semester.
+
+# Difficult deadline / pressure
+
+
+# Describe a moment when you received critical feedback. How did you respond and what did you take away from it?
+# Technical Storylines
+
+
+
+Polymorphism =>
+Polymorphism means ‘one interface, multiple behaviors’—the same method call can produce different behavior depending on the object.
+like cook(r1,r2) what if we have headchef or what if i have differrn treciepe
+like cook(r1,r2,r3) but eventuallyt it hav to cook that's where polymorphism play important role
+if it not exist we have to make different-2 symbol for addign int and concatinate strign and + conplex numbers etc
+we have to write all definiton
+
+
+
+
+WHY Amazon?
+Why software engineering?
+Critical feedback
+Ambiguous problem / incomplete information
+
+Ethical/difficult decision
+Proudest achievement - Clearling JEE MAINS/ADV and 10 GPA
